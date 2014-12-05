@@ -32,31 +32,31 @@ System features
 
     System feature X (таких блоков может быть несколько)
 
-    Description and priority
+        Description and priority
 
-    Stimulus/Response sequences
+        Stimulus/Response sequences
 
-    Functional requirements
+        Functional requirements
 
 External interface requirements
 
-User interfaces
+    User interfaces
 
-Software interfaces
+    Software interfaces
 
-Hardware interfaces
+    Hardware interfaces
 
-Communication interfaces
+    Communication interfaces
 
 Non functional requirements
 
-Performance requirements
+    Performance requirements
 
-Safety requirements
+    Safety requirements
 
-Software quality attributes
+    Software quality attributes
 
-Security requirements
+    Security requirements
 
 Other requirements
 
