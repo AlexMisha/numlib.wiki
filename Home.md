@@ -30,7 +30,7 @@ Overall Description
 
 System features
 
-    System feature X (таких блоков может быть несколько)
+    System feature 
 
         Description and priority
 
