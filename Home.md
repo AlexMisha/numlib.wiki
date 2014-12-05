@@ -2,41 +2,41 @@ Welcome to the numlib wiki!
 
 Introduction
 
-Purpose
+    Purpose
 
-Document conventions
+    Document conventions
 
-Intended Audience and Reading Suggestions
+    Intended Audience and Reading Suggestions
 
-Project scope
+    Project scope
 
-References
+    References
 
 Overall Description
 
-Product perspective
+    Product perspective
 
-Product features
+    Product features
 
-User classes and characteristics
+    User classes and characteristics
 
-Operating environment
+    Operating environment
 
-Design and implementation constraints
+    Design and implementation constraints
 
-User documentation
+    User documentation
 
-Assumptions and dependencies
+    Assumptions and dependencies
 
 System features
 
-System feature X (таких блоков может быть несколько)
+    System feature X (таких блоков может быть несколько)
 
-Description and priority
+    Description and priority
 
-Stimulus/Response sequences
+    Stimulus/Response sequences
 
-Functional requirements
+    Functional requirements
 
 External interface requirements
 
