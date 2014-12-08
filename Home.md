@@ -23,10 +23,10 @@
     **User classes and characteristics**
 
     **Operating environment**
-
     Intel х86-32
 
     **Design and implementation constraints**
+    Masm32
 
     **User documentation**
 
