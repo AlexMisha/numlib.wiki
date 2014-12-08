@@ -1,6 +1,6 @@
 Welcome to the numlib wiki!
 
-Introduction
+**Introduction**
 
     Purpose
 
@@ -12,7 +12,7 @@ Introduction
 
     References
 
-Overall Description
+**Overall Description**
 
     Product perspective
 
@@ -28,7 +28,7 @@ Overall Description
 
     Assumptions and dependencies
 
-System features
+**System features**
 
     System feature 
 
@@ -38,7 +38,7 @@ System features
 
         Functional requirements
 
-External interface requirements
+**External interface requirements**
 
     User interfaces
 
@@ -48,7 +48,7 @@ External interface requirements
 
     Communication interfaces
 
-Non functional requirements
+**Non functional requirements**
 
     Performance requirements
 
@@ -58,10 +58,10 @@ Non functional requirements
 
     Security requirements
 
-Other requirements
+**Other requirements**
 
-Appendix A: Glossary
+**Appendix A: Glossary**
 
-Appendix B: Analysis Models
+**Appendix B: Analysis Models**
 
-Appendix C: Issues list
+**Appendix C: Issues list**
