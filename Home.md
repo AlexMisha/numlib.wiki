@@ -25,6 +25,8 @@
 
     **Operating environment**
 
+    Intel х86-32
+
     **Design and implementation constraints**
 
     **User documentation**
