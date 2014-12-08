@@ -18,6 +18,9 @@
 
     **Product features**
 
+                          - API для преобразования строковых представлений чисел в двоичный формат и обратно
+                          - математические опереции с двоичными числами 
+
     **User classes and characteristics**
 
     **Operating environment**
