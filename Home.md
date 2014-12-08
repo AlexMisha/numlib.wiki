@@ -2,7 +2,7 @@
 
 **Introduction**
 
-    *Purpose*
+    **Purpose**
 
     **Document conventions**
 
