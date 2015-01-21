@@ -1,4 +1,4 @@
-![](https://www.sendspace.com/file/9buj28)**Welcome to the numlib wiki!**
+**Welcome to the numlib wiki!**
 
 **Introduction**
 
@@ -20,6 +20,7 @@
       1. Протокол данных, понятный библиотеке и пользователю.
       2. API-функция, быстро приводящая пользовательский ввод в бинарный формат и обратно.
       3. Быстрая работа со скалярными числами.
+
 
     **User classes and characteristics**
 
