@@ -1,4 +1,4 @@
-**Welcome to the numlib wiki!**
+![](https://github.com/AlexMisha/numlib/blob/try-numlib-1.0/docs/images/numlib-principal.png)**Welcome to the numlib wiki!**
 
 **Introduction**
 
