@@ -2,15 +2,15 @@
 
 **Introduction**
 
-    **Purpose**
+    Purpose
 
-    **Document conventions**
+    Document conventions
 
-    **Intended Audience and Reading Suggestions**
+    Intended Audience and Reading Suggestions
 
-    **Project scope**
+    Project scope
 
-    **References**
+    References
 
 **Overall Description**
 
