@@ -1,4 +1,4 @@
-![]**Welcome to the numlib wiki!**
+**Welcome to the numlib wiki!**
 
 **Introduction**
 
@@ -13,6 +13,8 @@
     **References**
 
 **Overall Description**
+
+![](https://github.com/AlexMisha/numlib/blob/try-numlib-1.0/docs/images/numlib-principal.png)
 
     **Product perspective**
 
