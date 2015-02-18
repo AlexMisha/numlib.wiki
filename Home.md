@@ -1,75 +1,115 @@
-**Welcome to the numlib wiki!**
+# Introduction
 
-**Introduction**
+## Purpose
 
-    Purpose
+## Document conventions
+1. numlib-API - набор экспортируемых библиотекой функций.
+2. Протокол numlib - формат данных для взаимодействия с numlib-API из конченого приложения.
+3. Строковое десятичное целое - пользовательское представление целого числа в виде строковой последовательности символов (десятичных чисел).
+4. Двоичное целое - двоичное представление целого числа с разрядностью (количеством бит) зависящей от его размера.
 
-    Document conventions
+## Intended Audience and Reading Suggestions
 
-    Intended Audience and Reading Suggestions
+## Project scope
 
-    Project scope
+## References
 
-    References
+# Overall Description
 
-**Overall Description**
+## Product perspective
+
+## Product features
+
+UML-sequence использования numlib в конечном приложении:
 
 ![](https://github.com/AlexMisha/numlib/blob/try-numlib-1.0/docs/images/numlib-principal.png)
 
-    Product perspective
 
-    Product features
-      1. Протокол данных, понятный библиотеке и пользователю.
-      2. API-функция, быстро приводящая пользовательский ввод в бинарный формат и обратно.
-      3. Быстрая работа со скалярными числами.
+## User classes and characteristics
 
+## Operating environment
+Intel х86-32
 
-    User classes and characteristics
+## Design and implementation constraints
+Masm32
 
-    Operating environment
-    Intel х86-32
+## User documentation
 
-    Design and implementation constraints
-    Masm32
+## Assumptions and dependencies
 
-    User documentation
+# System features
 
-    Assumptions and dependencies
+## System feature: NumlibData  
 
-**System features**
+### Description and priority
 
-    System feature  
+Основная структура протокола numlib для передачи скалярных чисел в/из numlib-API в форматах:
 
-        Description and priority
+1. Строковое десятичное целое
+2. Двоичное целое
 
-        Stimulus/Response sequences
+### Stimulus/Response sequences
 
-        Functional requirements
+аллоцируется NumlibDataAlloc 
 
-**External interface requirements**
+деаллоцируется NumlibDataFree  
 
-    User interfaces
+### Functional requirements
 
-    Software interfaces
+описываем поля структуры...
 
-    Hardware interfaces
+## System feature: NumlibDataAlloc  
 
-    Communication interfaces
+### Description and priority
 
-**Non functional requirements**
+API аллокации структуры протокола numlib
 
-    Performance requirements
+### Stimulus/Response sequences
 
-    Safety requirements
+по требованию
 
-    Software quality attributes
+### Functional requirements
 
-    Security requirements
+описываем прототип...
 
-**Other requirements**
+## System feature: NumlibDataFree  
 
-**Appendix A: Glossary**
+### Description and priority
 
-**Appendix B: Analysis Models**
+API деаллокации структуры протокола numlib
 
-**Appendix C: Issues list**
+### Stimulus/Response sequences
+
+по требованию
+
+### Functional requirements
+
+описываем прототип...
+
+# External interface requirements
+
+## User interfaces
+
+## Software interfaces
+
+## Hardware interfaces
+
+## Communication interfaces
+
+# Non functional requirements
+
+## Performance requirements
+
+## Safety requirements
+
+## Software quality attributes
+
+## Security requirements
+
+# Other requirements
+
+## Appendix A: Glossary
+
+## Appendix B: Analysis Models
+
+## Appendix C: Issues list
