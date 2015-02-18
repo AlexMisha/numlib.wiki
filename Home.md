@@ -16,25 +16,25 @@
 
 ![](https://github.com/AlexMisha/numlib/blob/try-numlib-1.0/docs/images/numlib-principal.png)
 
-    **Product perspective**
+    Product perspective
 
-    **Product features**
+    Product features
       1. Протокол данных, понятный библиотеке и пользователю.
       2. API-функция, быстро приводящая пользовательский ввод в бинарный формат и обратно.
       3. Быстрая работа со скалярными числами.
 
 
-    **User classes and characteristics**
+    User classes and characteristics
 
-    **Operating environment**
+    Operating environment
     Intel х86-32
 
-    **Design and implementation constraints**
+    Design and implementation constraints
     Masm32
 
-    **User documentation**
+    User documentation
 
-    **Assumptions and dependencies**
+    Assumptions and dependencies
 
 **System features**
 
