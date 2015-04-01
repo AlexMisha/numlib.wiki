@@ -56,8 +56,10 @@ Masm32
 
 ### Functional requirements
 
-1. Вход -  Строковое десятичное целое, не превышающее 8 знаков.
-2. Выход - Двоичное целое, равное данному десятичному целому.
+bSize BYTE ?
+bType BYTE ?
+wBufSize WORD ?
+plBuffer DWORD ? 
 
 ## System feature: NumlibDataAlloc  
 
