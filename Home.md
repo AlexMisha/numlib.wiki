@@ -55,7 +55,9 @@ Masm32
 деаллоцируется NumlibDataFree  
 
 ### Functional requirements
+
 Поля структуры: 
+
 bSize BYTE ?
 bType BYTE ?
 wBufSize WORD ?
