@@ -56,12 +56,15 @@ Masm32
 
 ### Functional requirements
 
-Поля структуры: 
+bType
+Для определения типа данных в структуре на данный момент. Значение bin - данные в двоичной форме. Значение string - данные в строковой форме.
+bSize
+Размер памяти, который занимают данные на данный момент.
+wBufSize
+Размер памяти, который занимает строка.
+dwBuffer
+Для указателя на буффер, в котором хранятся данные.
 
-bSize BYTE ?
-bType BYTE ?
-wBufSize WORD ?
-plBuffer DWORD ? 
 
 ## System feature: NumlibDataAlloc  
 
