@@ -56,7 +56,7 @@ Masm32
 
 ### Functional requirements
 
-__bType
+#### bType
 
 Для определения типа данных в структуре на данный момент. 
 
