@@ -60,7 +60,7 @@ Masm32
 
 Тип данных структуры.
 
-[[home|Constants]]
+[[Constants]]
 
 ###### bSize
 
