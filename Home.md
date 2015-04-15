@@ -104,14 +104,6 @@ API деаллокации структуры протокола numlib
 1. Вход - Двоичное целое.
 2. Выход - Десятичное целое, равное данному двоичному целому. 
 
-## System feature:
-
-## Constants
-
-bin equ 1 - данные в двоичной форме.
-
-string equ 2 - данные в строковой форме.
-
 # External interface requirements
 
 ## User interfaces
