@@ -60,6 +60,8 @@ Masm32
 
 Тип данных структуры.
 
+[[Constants]](https://github.com/AlexMisha/numlib/wiki)
+
 ###### bSize
 
 Размер структуры. 
