@@ -60,13 +60,9 @@ Masm32
 
 Тип данных структуры.
 
-
-
 ###### bSize
 
 Размер структуры. 
-
-[## System feature:  ## Constants  bin equ 1 - данные в двоичной форме.  string equ 2 - данные в строковой форме.](https://github.com/AlexMisha/numlib/wiki/Home/_edit)
 
 ###### wBufSize
 
