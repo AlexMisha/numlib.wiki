@@ -74,8 +74,7 @@ Masm32
 
 ###### dwBuffer
 
-Указатель на буффер, в котором хранятся данные.
-
+Указатель на буффер.
 
 ## System feature: NumlibDataAlloc  
 
