@@ -2,6 +2,6 @@
 
 ## Constants
 
-bin equ 1 - данные в двоичной форме.
+BINARY_TYPE equ 1
 
-string equ 2 - данные в строковой форме.
+STRING_TYPE equ 2
